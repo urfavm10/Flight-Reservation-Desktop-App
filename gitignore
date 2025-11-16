@@ -1,0 +1,21 @@
+# Python cache files
+__pycache__/
+*.pyc
+
+# Build / Dist folders from PyInstaller
+build/
+dist/
+
+# Executable files
+*.exe
+
+# SQLite database 
+flights.db
+
+# IDE / Editor settings
+.vscode/
+.idea/
+
+# OS system files
+Thumbs.db
+.DS_Store
