@@ -1,7 +1,7 @@
 # Flight Reservation Desktop App
 
 ## Description
-Modern desktop application to manage flight reservations using Python, Tkinter, and SQLite.
+✈️ Ultimate Flight Reservation App – Modern desktop app with Python, Tkinter & SQLite. Book, edit, view & delete flights effortlessly with sleek UI, smooth hover effects, error handling & ready-to-run Windows .exe!
 
 ## Features
 - Book, view, update, delete reservations
@@ -15,8 +15,8 @@ Modern desktop application to manage flight reservations using Python, Tkinter, 
 1. Install Python 3.x
 2. Install required libraries:
 3. Run the application:
-- Either by running `main.py` in Python
-- Or using `main.exe` if using the compiled version
+   - Either by running `main.py` in Python
+   - Or using `main.exe` if using the compiled version
 
 ## Usage
 1. Home Page: Navigate to Book Flight or View Reservations
